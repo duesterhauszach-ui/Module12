@@ -15,7 +15,20 @@ A stub is a function that returns a simple value that is sufficient for testing 
 # if A+ >= 97, A >= 93, A- >= 90, B+ >= 87, B >= 83 B- = 80...
 # example: if A+ score = 97
 def convert_to_score(letter):
-    #enter syntax here
+    if letter == "A+":
+        return 97
+    elif letter == "A":
+        return 93
+    elif letter == "A-":
+        return 90
+    elif letter == "B+":
+        return 87
+    elif letter == "B":
+        return 83
+    elif letter == "B-":
+        return 80
+    else:
+        return 60
     return 90
 
 # Function average_score
